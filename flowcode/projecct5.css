@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+}
+.background-color{
+    background-color: rgba(0, 128, 255, 0.59);
+    height: 250px;
+}
+.background {
+    background-color: blue;
+    display: flex;
+    gap: 20px;
+    padding: 5px;
+    padding-bottom: 0;
+    font-size: 15px;
+    line-height: 35px;
+    
+}
+.background  h3 {
+    margin-right: auto;
+    margin-left: 20px;
+    margin-top: 0;
+    color: white;
+    
+}
+.background  a:link {
+    margin-right: 20px;
+    color: white;
+    text-decoration: none;
+}
+.background a:visited{
+color: white;
+}
+.background a:hover{
+    color: blueviolet;
+
+}
+.background a:active{
+  color: brown;
+}
+#Home{
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    padding: 50px 0 0 0; 
+}
+.background-color p{
+    color: white;
+    text-align: center;
+    padding: 30px 0 0 0;
+    font-size: 15px;
+}
+.background-color p a {
+    text-decoration: none;
+    color: black;
+    background-color: hwb(43 22% 7%);
+    padding: 10px;
+    border-radius: 5px;
+}
+ .background-color p a:hover{
+   background-color: hwb(43 4% 27%);
+;
+ }
+#services{
+    text-align: center;
+    color:  rgba(0, 128, 255, 0.59);
+    padding: 30px 0 0 0;
+}
+section{
+      display: flex;
+      justify-content: center;
+    gap: 10px;
+   padding: 20px 0 0 0;
+
+}
+section > div {
+    background-color: white;
+    text-align: center;
+    width: 250px;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 0 3px 1.5px rgba(0, 0, 0, 0.179) ;
+    font-size: 15px;
+}
+section > div h3{
+    color: rgba(0, 128, 255, 0.59);
+    padding: 0 0 20px 0 ;
+}
+.About{
+    background-color: rgba(192, 192, 192, 0.444);
+    text-align: center;
+    padding: 20px 0 0 0;
+    margin: 20px 0 0 0;
+    height: 150px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 3px 1.5px rgba(0, 0, 0, 0.179) ;
+    font-size: 15px;
+    
+}.About h2{
+    color: rgba(0, 128, 255, 0.59);
+    padding: 0 0 30px 0;
+}.About p{
+ max-width: 600px;
+ line-height: 2;
+ margin:auto;
+}
+#Contact{
+    text-align: center;
+       color:  rgba(0, 128, 255, 0.59);
+    padding: 30px 0 20px 0;
+}
+.mohamed{
+    background-color:rgba(0, 128, 255, 0.59) ;
+    text-align: center;
+  padding: 10px 0 10px 0;
+}
+section > div:hover {
+    translate: 0 -8px;
+    box-shadow: 0 2px 5px 2px gray;
+}
+.contact-container {display: flex;
+    justify-content: space-evenly;
+    
+}
+.contact-container > div  {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    text-align: center;
+}
+.contact-container > div > i{
+    font-size: 30px;
+    margin-top: 10px;
+}
+.contact-container > div > h5 {
+    margin-top: 40px;
+}
+.contact-container > div:hover {
+   box-shadow: 3px -2px 3px 2px gold,
+               -3px 2px 20px 2px rgb(53, 190, 236);
+    transition: 1s ease-out;
+    
+}
